@@ -38,26 +38,37 @@ Data theft, fraud, or malware deployment occurs.
 
 ---
 
-# Attack Flow Diagram
+---
 
-Attacker Research
-        ↓
-Fake Email Created
-        ↓
-Email Sent
-        ↓
-User Clicks Link
-        ↓
-Fake Login Page
-        ↓
-Credentials Stolen
-        ↓
-Account Takeover
-        ↓
-Data Access
-        ↓
-Security Incident
+## Attack Flow Diagram
 
+```text
+ [ Attacker OSINT Research ]
+              │
+              ▼
+ [ Lookalike Domain Registered ]
+              │
+              ▼
+ [ Urgent Phishing Email Sent ]
+              │
+              ▼
+    [ User Clicks Link ]
+              │
+              ▼
+ [ Spoofed Login Portal Opens ]
+              │
+              ▼
+ [ Credentials Input & Stolen ]
+              │
+              ▼
+ [ Attacker Authenticates to M365 ]
+              │
+              ▼
+ [ Malicious Inbox Rules Created ]
+              │
+              ▼
+ [ Data Exfiltration / Financial Fraud ]
+```
 ---
 
 # Detailed Attack Chain
