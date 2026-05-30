@@ -71,20 +71,26 @@ Data theft, fraud, or malware deployment occurs.
 ```
 ---
 
-# Detailed Attack Chain
-
-Reconnaissance
-        ↓
-Phishing Email
-        ↓
-User Interaction
-        ↓
-Credential Theft
-        ↓
-Account Takeover
-        ↓
-Privilege Escalation
-        ↓
-Data Access
-        ↓
-Business Impact
+## Detailed Attack Chain (MITRE ATT&CK Style)
+```
+[ Reconnaissance ]
+        |
+        v
+[ Phishing Email ]
+        |
+        v
+[ User Click) ]
+        |
+        v
+[ Credential Theft ]
+        |
+        v
+[ Acount Takeover ]
+        |
+        v
+[ Data Access ]
+        |
+        v
+[ Business Impact ]
+```
+        
